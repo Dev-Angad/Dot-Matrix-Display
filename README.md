@@ -2,7 +2,7 @@
 # Dot Matrix Display
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/LED_matrix_display.jpg/640px-LED_matrix_display.jpg" width="500" alt="LED Dot Matrix Display">
+  <img src="Image/dotmatrixdisplay.jpg" width="200" alt="LED Dot Matrix Display">
 </p>
 
 ## 📌 About
